@@ -1,0 +1,7 @@
+field,crm,vendor,scraped,unique_people
+Location completeness,85.91,88.96,100.00,3000
+LinkedIn completeness,0.00,93.39,100.00,3000
+Email completeness,100.00,100.00,0.00,3000
+Title completeness,88.60,100.00,100.00,3000
+Phone completeness,59.28,0.00,0.00,3000
+Company completeness,94.71,100.00,75.23,3000

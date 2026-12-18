@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+
+# macOS system files
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# Original assignment data
+raw/
